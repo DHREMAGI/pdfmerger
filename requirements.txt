@@ -1,0 +1,7 @@
+fastapi 
+uvicorn 
+pypdf 
+reportlab 
+python-multipart
+pip install fastapi uvicorn pdfplumber reportlab python-multipart
+pip install fastapi pydantic uvicorn pypdf pillow
